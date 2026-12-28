@@ -32,3 +32,35 @@ This project focuses on auditing a public-facing website for accessibility issue
 
 ## Author
 Vanathi G
+Architecture Documentation
+
+1. Client
+
+The client folder contains the frontend part of the application. It is responsible for user interaction and displaying content.
+
+2. Server
+
+The server folder contains the backend part of the application. It handles application logic and server-side operations.
+
+3. Documentation
+
+The docs folder contains project documentation and accessibility audit reports.
+
+4. Tests
+
+The tests folder is used to organize test cases and testing documentation.
+
+5. Local Setup
+
+1. Clone the GitHub repository.
+2. Open the project folder.
+3. Install the required dependencies.
+4. Start the client and server using their configured commands.
+
+6. First Feature Slice
+
+A basic accessibility feature can be developed by creating a frontend page, connecting it to a backend endpoint, and testing the complete workflow.
+
+7. Architecture Goal
+
+Maintain clear separation between frontend, backend, documentation, and testing.
