@@ -30,7 +30,7 @@ Text zoom| Passed
 Link readability| Passed
 Mobile scrolling| Passed
 Keyboard navigation| Not Tested
-Image alternative text| Checked
+Image alternative text| Not tested
 
 4. Conclusion
 
