@@ -67,3 +67,4 @@ An accessible contact form is planned as the first feature.
 ## Architecture Goal
 
 Maintain clear separation between frontend, backend, documentation, and testing.
+- Passed Audits: 26
