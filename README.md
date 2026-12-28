@@ -64,3 +64,20 @@ A basic accessibility feature can be developed by creating a frontend page, conn
 7. Architecture Goal
 
 Maintain clear separation between frontend, backend, documentation, and testing.
+## Architecture Tree
+
+accessibility-audit-project/
+│
+├── client/
+│   └── README.md
+│
+├── server/
+│   └── README.md
+│
+├── docs/
+│   └── README.md
+│
+├── tests/
+│   └── README.md
+│
+└── README.md
