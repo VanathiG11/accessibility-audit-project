@@ -31,6 +31,12 @@ Link readability| Passed
 Mobile scrolling| Passed
 Keyboard navigation| Not Tested
 Image alternative text| Not tested
+| Legal and Policies page readability | Passed |
+| Legal and Policies link navigation | Passed |
+| System Status page readability | Passed |
+| Help page readability and link navigation | Passed |
+| Support Us page readability and link navigation | Passed |
+| Corporation page readability and link navigation | Passed |
 
 4. Conclusion
 
