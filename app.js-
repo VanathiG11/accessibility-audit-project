@@ -1,0 +1,19 @@
+import { getPosts } from "./api.js";
+
+const container = document.getElementById("posts");
+
+async function displayPosts() {
+    container.innerHTML = "Loading...";
+
+    const posts = await getPosts();
+
+    container.innerHTML = "";
+
+    posts.forEach(post => {
+        const item = document.createElement("div");
+        item.textContent = post.title;
+        container.appendChild(item);
+    });
+}
+
+displayPosts();
