@@ -1,19 +1,33 @@
 import { getPosts } from "./api.js";
 
 const container = document.getElementById("posts");
+const search = document.getElementById("search");
 
 async function displayPosts() {
-    container.innerHTML = "Loading...";
+    container.textContent = "Loading...";
 
-    const posts = await getPosts();
+    let posts = JSON.parse(localStorage.getItem("posts"));
 
-    container.innerHTML = "";
+    if (!posts) {
+        posts = await getPosts();
+        localStorage.setItem("posts", JSON.stringify(posts));
+    }
 
-    posts.forEach(post => {
-        const item = document.createElement("div");
-        item.textContent = post.title;
-        container.appendChild(item);
-    });
+    function render() {
+        container.innerHTML = "";
+        const filtered = posts.filter(p =>
+            p.title.toLowerCase().includes(search.value.toLowerCase())
+        );
+
+        filtered.forEach(post => {
+            const div = document.createElement("div");
+            div.textContent = post.title;
+            container.appendChild(div);
+        });
+    }
+
+    search.addEventListener("input", render);
+    render();
 }
 
 displayPosts();
