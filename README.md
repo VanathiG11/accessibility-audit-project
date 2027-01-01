@@ -81,3 +81,33 @@ accessibility-audit-project/
 │   └── README.md
 │
 └── README.md
+Final Capstone Project
+
+Project Title
+
+Interactive Product Catalog
+
+Features
+
+- Login Simulation
+- Product Catalog
+- Add Products
+- Edit Products
+- Delete Products
+- Persistent Data using LocalStorage
+- Responsive User Interface
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- LocalStorage
+
+Live Demo
+
+https://vanathig11.github.io/accessibility-audit-project/capstone.html
+
+Conclusion
+
+This project demonstrates a simple interactive product catalog with basic login simulation and CRUD operations.
