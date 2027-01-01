@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Capstone Project</title>
+<style>
+body{font-family:Arial;background:#f2f4f8;text-align:center;padding:20px}
+.container{background:white;padding:20px;border-radius:12px;max-width:500px;margin:auto}
+input,button{padding:10px;margin:5px;border-radius:6px}
+button{background:#2457c5;color:white;border:0}
+li{padding:10px;text-align:left}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Product Catalog</h1>
+<h3>Login Simulation</h3>
+<input id="username" placeholder="Enter username">
+<button onclick="login()">Login</button>
+<p id="status">Please login</p>
+<hr>
+<h3>Manage Products</h3>
+<input id="product" placeholder="Product name">
+<button onclick="addProduct()">Add Product</button>
+<ul id="catalog"></ul>
+</div>
+<script>
+let products=JSON.parse(localStorage.getItem("products")||"[]");
+function login(){
+let name=document.getElementById("username").value;
+document.getElementById("status").innerText=name?"Welcome "+name:"Enter username";
+}
+function save(){
+localStorage.setItem("products",JSON.stringify(products));
+show();
+}
+function addProduct(){
+let p=document.getElementById("product").value.trim();
+if(p){products.push(p);document.getElementById("product").value="";save();}
+}
+function editProduct(i){
+let p=prompt("Edit product",products[i]);
+if(p!==null&&p.trim()){products[i]=p.trim();save();}
+}
+function deleteProduct(i){
+products.splice(i,1);save();
+}
+function show(){
+document.getElementById("catalog").innerHTML="";
+products.forEach((p,i)=>{
+let li=document.createElement("li");
+li.textContent=p+" ";
+let e=document.createElement("button");
+e.textContent="Edit";e.onclick=()=>editProduct(i);
+let d=document.createElement("button");
+d.textContent="Delete";d.onclick=()=>deleteProduct(i);
+li.append(e,d);
+document.getElementById("catalog").append(li);
+});
+}
+show();
+</script>
+</body>
+</html>
